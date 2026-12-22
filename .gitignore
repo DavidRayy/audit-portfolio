@@ -155,3 +155,22 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Secrets
+.env
+.env.*
+*.key
+
+# Foundry
+out/
+cache/
+broadcast/
+
+# Dependencies
+node_modules/
+lib/
+
+# Editor / OS
+.vscode/
+.history/
+.DS_Store
