@@ -1,12 +1,15 @@
-# Audit Portfolio
+# David Ray | Smart Contract Security
 
-Learning smart contract security (Solidity, Foundry, EVM).
-Everything here is practice work, not paid client audits.
-AI-assisted, with static analysis and manual review.
+Hi, I'm David, a Web3 security researcher. I review smart contracts, mainly Solidity on EVM chains, and report vulnerabilities with practical fixes.
 
-## Practice reports
+Interested in feedback or working together?  
+Email: halocom74@gmail.com  
+Telegram: [@DavidRaymd](https://t.me/DavidRaymd)
 
-| Project | Type | Report |
+## Practice Reports
+Practice reviews, not paid client audits.
+
+| Protocol | About | Report |
 |---|---|---|
 | ParadiasSupplyChain | Token & vesting | [Report](practice/ParadiasSupplyChain/report.md) |
 | TreasuryDAO | Governance | [Report](practice/TreasuryDAO/report.md) |
