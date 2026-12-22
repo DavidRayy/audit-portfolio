@@ -1,18 +1,6 @@
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.24;
 
-/**
- * TreasuryDAO
- * ------------
- * DAO governance + treasury contract.
- * Deployment context (untuk Template B / OPSEC review):
- *  - Multisig admin: 3-of-5 Gnosis Safe, 2 signer memakai hot wallet di server yang sama
- *    dengan bot backend (overlap infrastruktur — dicatat untuk audit off-chain).
- *  - Tidak ada hardware wallet untuk signer treasury.
- *  - Tidak ada timelock on-chain terpisah; tim mengandalkan "gentlemen's agreement"
- *    24 jam sebelum eksekusi proposal treasury (ilusi timelock off-chain).
- */
-
 interface IERC20 {
     function transfer(address to, uint256 amount) external returns (bool);
     function transferFrom(address from, address to, uint256 amount) external returns (bool);
